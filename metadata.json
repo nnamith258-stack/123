@@ -1,0 +1,6 @@
+{
+  "name": "FloodGuard",
+  "description": "IoT-enabled flood monitoring, predictive telemetry, interactive GIS flood maps, and emergency dispatch command center.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
